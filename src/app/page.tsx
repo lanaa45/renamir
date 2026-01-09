@@ -47,7 +47,7 @@ export default function Home() {
   const categoryOrder = ['Gaya Hidup', 'Mekanisme & Anotomi Ginjal', 'Penyakit-Penyakit'];
 
   return (
-    <div className="flex flex-col gap-12 md:gap-16">
+    <div className="flex flex-col gap-8 md:gap-12">
       {/* Hero Section */}
       <section className="relative animate-fade-in-up text-center">
         <div className="relative z-10 flex flex-col gap-4 items-center">

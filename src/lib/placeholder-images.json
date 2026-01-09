@@ -3,13 +3,13 @@
     {
       "id": "education-1",
       "description": "A colorful plate of healthy food including fruits, vegetables, and lean protein.",
-      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NjQ1NjQxMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://iili.io/fOwo3rP.md.jpg",
       "imageHint": "healthy food"
     },
     {
       "id": "education-2",
       "description": "A person checking their blood pressure with a home monitor.",
-      "imageUrl": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Ymxvb2QlMjBwcmVzc3VyZXxlbnwwfHx8fDE3NjQ2NTcwNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://iili.io/fOwotGp.md.jpg",
       "imageHint": "blood pressure"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": "education-4",
       "description": "A person exercising outdoors, like jogging in a park.",
-      "imageUrl": "https://images.unsplash.com/photo-1715333150527-f102053983f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBleGVyY2lzaW5nfGVufDB8fHx8MTc2NDU0ODY3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://iili.io/fOwCf6P.md.jpg",
       "imageHint": "person exercising"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "education-6",
       "description": "A diagram showing the process of urine formation.",
-      "imageUrl": "https://images.unsplash.com/photo-1712053006217-93f98fe11f05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1cmluZSUyMHByb2Nlc3N8ZW58MHx8fHwxNzY0NjY2NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://iili.io/fOwgnAQ.md.jpg",
       "imageHint": "urine process"
     },
     {
@@ -50,9 +50,9 @@
     },
     {
       "id": "education-9",
-      "description": "A view from the patient's perspective in an emergency room, looking at doctors.",
-      "imageUrl": "https://images.unsplash.com/photo-1588776814546-1ff616332715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjk5ODV8MHwxfHNlYXJjaHw1fHxlbWVyZ2VuY3klMjByb29tfGVufDB8fHx8MTcxNzYxMDc4MXww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "emergency room"
+      "description": "Front view of an ambulance.",
+      "imageUrl": "https://iili.io/fOwSBqu.jpg",
+      "imageHint": "ambulance front"
     }
   ]
 }
